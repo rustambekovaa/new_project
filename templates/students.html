@@ -1,0 +1,35 @@
+{% extends 'base.html'%}
+
+{% block content %}
+<h1> Список студентов</h1>
+<ol>
+
+
+
+
+    <div class="cards">
+        {% for stud in students%}
+        <div class="card" style="width: 12rem; border: 1px solid black; padding: 20px; border-radius: 10px;">
+            {% if stud.img %}
+            <img src="{{ stud.img.url }}" class="card-img-top" alt="Фото студента"
+                style="height: 180px; object-fit: cover;">
+            {% else %}
+            <p style="height: 180px; object-fit: cover; display: flex; align-items: center;">Нет фото</p>
+            {% endif %}
+
+            <div class="card-body">
+                <h5 class="card-title">{{ stud.name }}</h5>
+                <p class="card-text">{{ stud.info }}</p>
+                <a href="#" class="btn btn-primary">Подробнее</a>
+            </div>
+        </div>
+        {%endfor%}
+
+    </div>
+
+
+
+
+
+
+    {%endblock%}

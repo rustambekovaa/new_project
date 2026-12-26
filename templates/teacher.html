@@ -1,0 +1,14 @@
+{% extends 'base.html'%}
+
+{% block content %}
+<h1> Список Учителей</h1>
+<ol>
+    {% for t in teacher%}
+    <li>{{stud.name}}
+        <span style=" color: red;">{{t.last_name|default:"не написано"}}</span>
+        - {{t.age}}лет
+    </li>
+    {%endfor%}
+
+</ol>
+{%endblock%}

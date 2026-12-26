@@ -1,0 +1,14 @@
+{% extends 'base.html'%}
+
+{% block content %}
+{% if student.img %}
+<img style="width: 30px; height: 30%;" 
+src="{{ student.img.url }}" alt="">
+{% endif %}
+<p>нет фото</p>
+
+<p><b>name: </b> {{student.name|upper}}</p>
+<p><b>last_name: </b> {{student.last_name }}</p>
+<p><b>age: </b> {{student.age}}</p>
+<p><b>info: </b> {{student.info|truncatechars:56}}</p>
+{%endblock%}
