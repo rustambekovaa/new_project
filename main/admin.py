@@ -43,7 +43,7 @@ class AdminStudents(admin.ModelAdmin):
     #     }),
     # )
     # prepopulated_fields = {'last_name': ('name',)}
-    exclude = ('ball',)
+    exclude = ()
     list_display_links = (
         'id',
         'name',
